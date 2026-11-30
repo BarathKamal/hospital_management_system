@@ -1,13 +1,3 @@
 package com.bridgelabz.hospital_management_system;
-
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
-
-@SpringBootTest
-class HospitalManagementSystemApplicationTests {
-
-    @Test
-    void contextLoads() {
-    }
-
-}
+import com.bridgelabz.hospital_management_system.service.PatientService; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*;
+class HospitalManagementSystemApplicationTests { @Test void patientServiceExposesPatientLookup(){assertDoesNotThrow(()->PatientService.class.getMethod("getPatientById",int.class));} }

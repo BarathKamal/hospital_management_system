@@ -1,13 +1,3 @@
 package com.bridgelabz.hospital_management_system;
-
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
-
-@SpringBootTest
-class HospitalManagementSystemApplicationTests {
-
-    @Test
-    void contextLoads() {
-    }
-
-}
+import com.bridgelabz.hospital_management_system.dto.PatientDto; import com.bridgelabz.hospital_management_system.mapper.Mapper; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*;
+class HospitalManagementSystemApplicationTests { @Test void patientDtoRoundTripsThroughMapper(){Mapper m=new Mapper(); PatientDto d=new PatientDto("Asha",30,"Female","Flu","Pune","1234567890"); PatientDto result=m.toDto(m.toEntity(d)); assertAll(()->assertEquals(d.getName(),result.getName()),()->assertEquals(d.getAge(),result.getAge()),()->assertEquals(d.getPhoneNumber(),result.getPhoneNumber()));} }

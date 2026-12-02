@@ -2,6 +2,10 @@ package com.bridgelabz.hospital_management_system.entity;
 
 import jakarta.persistence.*;
 
+/**
+ * User Entity class defining the methods and attributes
+ **/
+
 @Entity
 public class User {
 

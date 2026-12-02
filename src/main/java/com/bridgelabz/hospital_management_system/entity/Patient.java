@@ -4,6 +4,10 @@ import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 
+/**
+ *Patient Entity class defining the methods and attributes
+ **/
+
 @Entity
 @Getter
 @Setter
@@ -31,6 +35,7 @@ public class Patient{
     @Column(length = 15,nullable = false)
     private String phoneNumber;
 
+    // Patient constructor
     public Patient(String name, int age, String gender, String disease, String address, String phoneNumber) {
         this.name = name;
         this.age = age;
